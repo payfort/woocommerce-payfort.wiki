@@ -161,5 +161,5 @@ Recurring payments are supported with WooCommerce Subscriptions plugin.
 - For WooCommerce subscriptions plugin configuration you can check the official plugin documentation. https://woocommerce.com/products/woocommerce-subscriptions/  
 - APS Plugin functionality depends on WooCommerce subscriptions plugin configuration. Make sure all configurations for the WooCommerce Subscriptions are correct.  
 
-For example: If “Turn off automatic renewal” checkbox under WooCommerce subscriptions plugin configuration is checked then Manuel Renewal won’t be possible WooCommerce admin panel as per Subscriptions plugin specifications. In this case customers need to manually renew the payment. 
+For example: If “Turn off automatic renewal” checkbox under WooCommerce subscriptions plugin configuration is checked then Manual Renewal won’t be possible WooCommerce admin panel as per Subscriptions plugin specifications. In this case customers need to manually renew the payment. 
 
